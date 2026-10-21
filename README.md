@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi,I'm Santoshi👋
 
-<!--
-**santoshibiradar09/santoshibiradar09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst | Computer Science Engineering Student
+I'm passionate about data analytics and exploring data to discover meaningful insights.
 
-Here are some ideas to get you started:
+# 🛠️ Skills
+- SQL: Joins, Subqueries, Data Analysis
+- Excel: Pivot Tables, Lookup Functions, Charts, Dashboards
+- Databases: PostgreSQL, SQLite
+- Python: Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 📊 Projects
+## Swiggy Restaurant Analysis- SQL 
+Analyzed Swiggy restaurant data using SQL to explore restaurant distribution and related insights.
+## Sales Dashboard- Excel
+Created an interactive dashboard to explore sales performance.
+## HR Analytics Dashboard- Excel
+Built a dashboard to explore HR metrics and attrition.
+
+# 🎓 Certifications
+- SQL Certificate- Cognitive Class
+
+# 🍀 Currently Learning 
+Advanced SQL, Python for Data Analysis, and data visualization.
+ 
+# 🤝 Connect with Me
+ LinkedIn: https://www.linkedin.com/in/santoshi-biradar-1892273a3/
