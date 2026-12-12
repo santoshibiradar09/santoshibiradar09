@@ -4,7 +4,7 @@
 I'm passionate about data analytics and exploring data to discover meaningful insights.
 
 # 🛠️ Skills
-- SQL: Joins, Subqueries, Data Analysis
+- SQL: Aggregations,Joins,Subqueries,CTEs,Window Functions
 - Excel: Pivot Tables, Lookup Functions, Charts, Dashboards
 - Databases: PostgreSQL, SQLite
 - Python: Currently Learning
