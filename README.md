@@ -10,7 +10,7 @@ I'm passionate about data analytics and exploring data to discover meaningful in
 - Python: Currently Learning
 
 # 📊 Projects
-## Zepto Retail Product Analysis- SQL
+## Zepto Inventory & Retail Analysis- SQL
 Analyzed product pricing,discounts,inventory and category-wise trends using PostgreSQL.
 ## Swiggy Restaurant Analysis- SQL 
 Analyzed Swiggy restaurant data using SQL to explore restaurant distribution and related insights.
